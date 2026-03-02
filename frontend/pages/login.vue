@@ -10,7 +10,7 @@
         </p>
       </div>
       
-      <div class="mt-8 space-y-6 bg-white dark:bg-neutral-900 shadow-xl border border-neutral-100 dark:border-neutral-800 rounded-2xl p-8">
+      <div class="mt-8 space-y-4 bg-white dark:bg-neutral-900 shadow-xl border border-neutral-100 dark:border-neutral-800 rounded-2xl p-8">
         <button
           @click="loginWithGoogle"
           class="group relative flex w-full justify-center rounded-xl border border-neutral-300 dark:border-neutral-600 bg-white dark:bg-neutral-800 px-4 py-3 text-sm font-semibold text-neutral-900 dark:text-white hover:bg-neutral-50 dark:hover:bg-neutral-700 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:ring-offset-2 transition-all duration-200"
@@ -25,6 +25,22 @@
             </svg>
           </span>
           Continue with Google
+        </button>
+
+        <div class="relative py-2">
+          <div class="absolute inset-0 flex items-center">
+            <div class="w-full border-t border-gray-200 dark:border-neutral-700"></div>
+          </div>
+          <div class="relative flex justify-center text-sm">
+            <span class="bg-white dark:bg-neutral-900 px-2 text-gray-500">Or new to Vanilla?</span>
+          </div>
+        </div>
+
+        <button
+          @click="loginWithGoogle"
+          class="group relative flex w-full justify-center rounded-xl border border-transparent bg-neutral-900 px-4 py-3 text-sm font-semibold text-white hover:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-neutral-900 focus:ring-offset-2 transition-all duration-200"
+        >
+          Sign up with Google
         </button>
 
         <div class="mt-6 text-center text-xs text-neutral-500">
